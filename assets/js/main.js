@@ -119,7 +119,7 @@ if (!localStorage.getItem('lm_cookie')) {
 const form    = document.getElementById('contact-form');
 const success = document.getElementById('form-success');
 
-form.addEventListener('submit', async (e) => {
+form?.addEventListener('submit', async (e) => {
   e.preventDefault();
   if (!form.checkValidity()) { form.reportValidity(); return; }
 
